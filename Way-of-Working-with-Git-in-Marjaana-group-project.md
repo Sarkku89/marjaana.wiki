@@ -16,7 +16,7 @@
 
 **Branches & merging**
 
-Each feature has their own branch. 
+* Each feature has their own branch. 
 
 * To the main branch will be merged only fully working and tested features.
 
